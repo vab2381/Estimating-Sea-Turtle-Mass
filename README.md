@@ -39,4 +39,4 @@ The error describes the turtle measurements and size range present in the study.
 
 ## Project materials
 
-- [Analysis notebook](sea_turtle_mass_estimation_EN.ipynb)
+- [English notebook overview](sea_turtle_mass_estimation_EN.ipynb)
