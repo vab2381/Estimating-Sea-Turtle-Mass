@@ -1,6 +1,6 @@
-# Sea Turtle Mass Estimation
+# Estimating Sea Turtle Mass from Measurements
 
-[Русская версия](README_RU.md)
+[Русская версия](README_RU.md) · [**Open the notebook**](sea_turtle_mass_estimation_EN.ipynb)
 
 ## Business objective
 
@@ -16,6 +16,10 @@ The validation-selected **SGDRegressor** uses standardized features, L1 regulari
 | Model MAE | Held-out test, target ≤ 5 kg | **3.76 kg** |
 | Model R² | Held-out test, target ≥ 0.97 | **0.9798** |
 | Mean prediction baseline MAE | Validation | About 28 kg |
+
+The notebooks include the saved results from the original run. Individual animal registration records are omitted.
+
+![Feature coefficients in the selected regression model](results.png)
 
 ## Data and evaluation design
 
@@ -36,5 +40,3 @@ The error describes the turtle measurements and size range present in the study.
 ## Project materials
 
 - [Analysis notebook](sea_turtle_mass_estimation_EN.ipynb)
-
-Public notebooks contain the calculation code. Summary results are reported above. Saved outputs and attachments are omitted from these copies.
