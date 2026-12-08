@@ -1,6 +1,6 @@
 # Оценка массы морских черепах по измерениям
 
-[English version](README.md) · [**Открыть тетрадку**](sea_turtle_mass_estimation_RU.ipynb)
+[English version](README.md) · [**Открыть полный анализ**](sea_turtle_mass_estimation_RU.ipynb)
 
 ## Исходная задача
 

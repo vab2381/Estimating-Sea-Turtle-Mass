@@ -1,6 +1,6 @@
 # Estimating Sea Turtle Mass from Measurements
 
-[Русская версия](README_RU.md) · [**Open the notebook**](sea_turtle_mass_estimation_EN.ipynb)
+[Русская версия](README_RU.md) · [**Full analysis in Russian**](sea_turtle_mass_estimation_RU.ipynb)
 
 ## Business objective
 
